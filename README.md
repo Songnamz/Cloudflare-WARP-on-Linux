@@ -2,7 +2,7 @@
 
 A clean, modern desktop client for [Cloudflare WARP](https://1.1.1.1/) on Linux — replaces the official Zero Trust taskbar with a minimal, personal-use GUI that lives in your system tray.
 
-![Status: Connected](https://img.shields.io/badge/status-working-brightgreen) ![Platform](https://img.shields.io/badge/platform-Linux%20%28X11%29-blue) ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![Status: Connected](https://img.shields.io/badge/status-working-brightgreen) ![Platform](https://img.shields.io/badge/platform-Linux-blue) ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 
 ---
 
@@ -11,18 +11,9 @@ A clean, modern desktop client for [Cloudflare WARP](https://1.1.1.1/) on Linux 
 - **System tray icon** — orange dot when connected, gray when disconnected, yellow while connecting
 - **Animated toggle** — click to connect / disconnect
 - **Auto-registration** — registers your device automatically on first use
-- **Settings menu** — switch mode, protocol, and DNS families without a terminal
 - **Auto-start** — launches on login
 - **Single-instance** — clicking the launcher again just raises the existing window
 - **Suppresses the Zero Trust taskbar** — removes the unwanted Cloudflare enterprise GUI
-
-### Settings menu options
-
-| Category | Options |
-|---|---|
-| Mode | WARP + DoH *(default)*, DNS only |
-| Protocol | WireGuard *(default)*, MASQUE |
-| DNS Families | Off, Malware filter, Full filter |
 
 ---
 
@@ -30,8 +21,8 @@ A clean, modern desktop client for [Cloudflare WARP](https://1.1.1.1/) on Linux 
 
 | Requirement | Notes |
 |---|---|
-| Ubuntu / Debian (apt-based) | Tested on Ubuntu 24.04 (Noble) |
-| X11 / XCB display server | Wayland is **not** supported |
+| Ubuntu / Debian (apt-based) | Tested on Ubuntu 26.04 |
+| X11 or Wayland display server | |
 | Python 3.10+ | Usually pre-installed |
 | `sudo` access | Needed to install packages and manage `warp-svc` |
 | Internet connection | To download the Cloudflare WARP package |
@@ -55,7 +46,7 @@ The installer will:
 6. Create a `warp-gui` terminal command
 7. Register a desktop entry (app menu) and an autostart entry
 
-> **Note:** If your distro codename is not in Cloudflare's repo, the installer automatically falls back to the `noble` (Ubuntu 24.04) packages.
+> **Note:** If your distro codename is not in Cloudflare's repo, the installer automatically falls back to the `noble` packages.
 
 ---
 
@@ -76,8 +67,7 @@ The app starts minimised to the system tray. Click the tray icon to open the pan
 
 1. **First launch** — toggle the switch ON; the app registers your device automatically and connects.
 2. **Connect / Disconnect** — click the toggle in the panel, or right-click the tray icon and choose **Connect** / **Disconnect**.
-3. **Change settings** — click the ⚙ gear icon in the top-right corner of the panel.
-4. **Quit** — right-click the tray icon → **Quit**, or close the terminal if launched from one.
+3. **Quit** — right-click the tray icon → **Quit**, or close the terminal if launched from one.
 
 ### Tray icon colours
 
